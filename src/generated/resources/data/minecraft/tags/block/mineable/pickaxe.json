@@ -1,8 +1,8 @@
 {
   "values": [
-    "baersadditions:platinum_block",
-    "baersadditions:platinum_ore",
-    "baersadditions:deepslate_platinum_ore",
-    "baersadditions:raw_platinum_block"
+    "baercraft:platinum_block",
+    "baercraft:platinum_ore",
+    "baercraft:deepslate_platinum_ore",
+    "baercraft:raw_platinum_block"
   ]
 }

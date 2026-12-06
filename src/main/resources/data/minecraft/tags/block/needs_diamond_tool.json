@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "baersadditions:platinum_block",
-    "baersadditions:platinum_ore"
+    "baercraft:platinum_block",
+    "baercraft:platinum_ore"
   ]
 }

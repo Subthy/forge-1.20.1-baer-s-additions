@@ -31,7 +31,7 @@ public class ExperienceConcentrate extends Item {
     public void appendHoverText(ItemStack pStack, TooltipContext pContext, List<Component> pTooltipComponents, TooltipFlag pIsAdvanced) {
         super.appendHoverText(pStack, pContext, pTooltipComponents, pIsAdvanced);
 
-        pTooltipComponents.add(Component.translatable("tooltip.baersadditions.experience_bottle.tooltip"));
+        pTooltipComponents.add(Component.translatable("tooltip.baercraft.experience_bottle.tooltip"));
         super.appendHoverText(pStack, pContext, pTooltipComponents, pIsAdvanced);
     }
 

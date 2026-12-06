@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "baercraft:item/trash_panda_craft_tome_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "baercraft:item/trash_panda_craft_tome_2d"
+    },
+    "ground": {
+      "parent": "baercraft:item/trash_panda_craft_tome_2d"
+    },
+    "fixed": {
+      "parent": "baercraft:item/trash_panda_craft_tome_2d"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "baercraft:gold_coin"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "baercraft:iron_coin"
+  }
+}

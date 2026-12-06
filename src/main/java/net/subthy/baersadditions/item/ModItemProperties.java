@@ -15,9 +15,6 @@ public class ModItemProperties {
         ItemProperties.register(ModItems.Gold_Coin.get(), ResourceLocation.fromNamespaceAndPath(BaersAdditions.MOD_ID, "count"),
                 (pStack, pLevel, pEntity, pSeed) -> pStack.getCount());
 
-        ItemProperties.register(ModItems.Diamond_Coin.get(), ResourceLocation.fromNamespaceAndPath(BaersAdditions.MOD_ID, "count"),
-                (pStack, pLevel, pEntity, pSeed) -> pStack.getCount());
-
         ItemProperties.register(ModItems.Netherite_Coin.get(), ResourceLocation.fromNamespaceAndPath(BaersAdditions.MOD_ID, "count"),
                 (pStack, pLevel, pEntity, pSeed) -> pStack.getCount());
     }

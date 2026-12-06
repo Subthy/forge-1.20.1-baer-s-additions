@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#c:is_plains",
-  "features": "baersadditions:lavender_placed",
-  "step": "vegetal_decoration"
-}

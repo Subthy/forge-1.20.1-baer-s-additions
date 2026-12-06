@@ -26,7 +26,7 @@ import org.slf4j.Logger;
 @Mod(BaersAdditions.MOD_ID)
 public class BaersAdditions {
     // Define mod id in a common place for everything to reference
-    public static final String MOD_ID = "baersadditions";
+    public static final String MOD_ID = "baercraft";
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
@@ -44,9 +44,6 @@ public class BaersAdditions {
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
-        event.enqueueWork(() -> {
-            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(ModBlocks.Lavender.getId(), ModBlocks.Potted_Lavender);
-        });
     }
 
     // Add the example block item to the building blocks tab

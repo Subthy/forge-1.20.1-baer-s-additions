@@ -63,20 +63,13 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_iron_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Iron_Coin.get()).build()))
                 .save(pWriter);
 
-        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.Diamond_Coin.get())
-                .pattern("AAA")
-                .pattern("AAA")
-                .pattern("AAA")
-                .define('A', ModItems.Gold_Coin.get())
-                .unlockedBy("has_gold_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Gold_Coin.get()).build()))
-                .save(pWriter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.Netherite_Coin.get())
                 .pattern("AAA")
                 .pattern("AAA")
                 .pattern("AAA")
-                .define('A', ModItems.Diamond_Coin.get())
-                .unlockedBy("has_diamond_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Diamond_Coin.get()).build()))
+                .define('A', ModItems.Gold_Coin.get())
+                .unlockedBy("has_gold_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Gold_Coin.get()).build()))
                 .save(pWriter);
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.Raw_Platinum.get(), 9)
@@ -112,11 +105,11 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .save(pWriter, BaersAdditions.MOD_ID + ":iron_coins_from_gold_coins");
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.Gold_Coin.get(), 9)
-                .requires(ModItems.Diamond_Coin.get())
-                .unlockedBy("has_diamond_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Diamond_Coin.get()).build()))
+                .requires(ModItems.Netherite_Coin.get())
+                .unlockedBy("has_diamond_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Netherite_Coin.get()).build()))
                 .save(pWriter, BaersAdditions.MOD_ID + ":gold_coins_from_diamond_coins");
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.Diamond_Coin.get(), 9)
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.Gold_Coin.get(), 9)
                 .requires(ModItems.Netherite_Coin.get())
                 .unlockedBy("has_netherite_coin", inventoryTrigger(ItemPredicate.Builder.item().of(ModItems.Netherite_Coin.get()).build()))
                 .save(pWriter, BaersAdditions.MOD_ID + ":diamond_coins_from_netherite_coins");

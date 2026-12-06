@@ -7,7 +7,7 @@ import net.minecraft.world.item.JukeboxSong;
 import net.subthy.baersadditions.BaersAdditions;
 
 // Music discs are data driven since 1.21: the song itself lives in
-// data/baersadditions/jukebox_song/<name>.json
+// data/baercraft/jukebox_song/<name>.json
 public class ModJukeboxSongs {
     public static final ResourceKey<JukeboxSong> Rainbow_Road = createKey("rainbow_road");
 

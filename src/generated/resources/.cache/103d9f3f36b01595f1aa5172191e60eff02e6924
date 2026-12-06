@@ -1,7 +1,4 @@
-// 1.21.1	2026-12-06T13:43:04.0306866	Registries
-d1a343c082aff85e299ebae66a50bb3db8fc3e9d data/baersadditions/neoforge/biome_modifier/add_lavender.json
+// 1.21.1	2026-12-06T17:43:44.0244794	Registries
 8807f4a0c9d4684ec50a031f62f0a6f21fc489c2 data/baersadditions/neoforge/biome_modifier/add_platinum_ore.json
-59d36c56b6bf315f64411317e2e94a6f3d184d16 data/baersadditions/worldgen/configured_feature/lavender.json
 ae40ac558893718933cd7f54fa7dd58b6ea960c9 data/baersadditions/worldgen/configured_feature/platinum_ore.json
-1649396baa0418387134ee68d59d92793deae006 data/baersadditions/worldgen/placed_feature/lavender_placed.json
 f6c87d4a7406bfbfa7c96295d560446594905fe4 data/baersadditions/worldgen/placed_feature/platinum_placed.json

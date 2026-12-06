@@ -23,8 +23,8 @@ public class ModItemModelProvider extends ItemModelProvider {
     protected void registerModels() {
         simpleItem(ModItems.Platinum_Ingot);
         simpleItem(ModItems.Platinum_Nugget);
-        simpleItem(ModItems.BaerCraft_Quests);
         simpleItem(ModItems.BaerCraft_Tome);
+        simpleItem(ModItems.BaerCraft_Server_Tome);
         simpleItem(ModItems.Blood_Concentrate);
         simpleItem(ModItems.Death_Concentrate);
         simpleItem(ModItems.Experience_Concentrate);
@@ -32,13 +32,13 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.Overworld_Concentrate);
         simpleItem(ModItems.Oxygen_Concentrate);
         simpleItem(ModItems.Oxytocin_Concentrate);
-        simpleItem(ModItems.Peoples_Republic_Tome);
+        simpleItem(ModItems.Dragon_Concentrate);
         simpleItem(ModItems.Vial_Bottle);
         simpleItem(ModItems.Nether_Concentrate);
         simpleItem(ModItems.Raw_Platinum);
         simpleItem(ModItems.Rainbow_Road);
-        simpleBlockItem(ModBlocks.Lavender);
-        simpleItem(ModItems.Arrow_Test);
+        simpleItem(ModItems.WorldEdit_Wand);
+        ModItems.WorldEdit_Brushes.forEach(this::simpleItem);
 
 
     }

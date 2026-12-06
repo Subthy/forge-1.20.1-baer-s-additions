@@ -1,35 +1,35 @@
-[06Dec2026 13:42:55.032] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatadev, --assetIndex, 17, --assetsDir, C:\\Users\\krist\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.268, --fml.neoFormVersion, 20240808.144430, --mod, baersadditions, --all, --output, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\generated\\resources, --existing, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\main\\resources]
-[06Dec2026 13:42:55.035] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.7+6-LTS
-[06Dec2026 13:42:55.038] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[06Dec2026 13:42:55.190] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatadev
-[06Dec2026 13:42:55.244] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/krist/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
-[06Dec2026 13:42:55.638] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
-[06Dec2026 13:42:55.639] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+[06Dec2026 17:43:36.827] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatadev, --assetIndex, 17, --assetsDir, C:\\Users\\krist\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.268, --fml.neoFormVersion, 20240808.144430, --mod, baersadditions, --all, --output, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\generated\\resources, --existing, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\main\\resources]
+[06Dec2026 17:43:36.831] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[06Dec2026 17:43:36.833] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[06Dec2026 17:43:36.938] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatadev
+[06Dec2026 17:43:36.988] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/krist/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
+[06Dec2026 17:43:37.349] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[06Dec2026 17:43:37.352] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
      Mod List:
 		Name Version (Mod Id)
 
-		Baers Additions 2.0.7-1.21.1 (baersadditions)
+		Baers Additions 3.0.0-1.21.1 (baersadditions)
 		Minecraft 1.21.1 (minecraft)
 		NeoForge 21.1.268 (neoforge)
-[06Dec2026 13:42:56.610] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatadev' with arguments [--gameDir, ., --assetsDir, C:\Users\krist\.gradle\caches\neoformruntime\assets, --assetIndex, 17, --mod, baersadditions, --all, --output, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\generated\\resources, --existing, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\main\\resources]
-[06Dec2026 13:42:57.076] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [baersadditions]
-[06Dec2026 13:42:57.095] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[06Dec2026 13:43:02.983] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
-[06Dec2026 13:43:03.409] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/krist/IdeaProjects/forge-1.20.1-baer-s-additions/build/moddev/artifacts/neoforge-21.1.268.jar%23189!/assets/.mcassetsroot' uses unexpected schema
-[06Dec2026 13:43:03.409] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/krist/IdeaProjects/forge-1.20.1-baer-s-additions/build/moddev/artifacts/neoforge-21.1.268.jar%23189!/data/.mcassetsroot' uses unexpected schema
-[06Dec2026 13:43:03.713] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[06Dec2026 13:43:03.831] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 117 ms
-[06Dec2026 13:43:03.832] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[06Dec2026 13:43:03.862] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 30 ms
-[06Dec2026 13:43:03.863] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: baersadditions
-[06Dec2026 13:43:03.905] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: baersadditions finished after 42 ms
-[06Dec2026 13:43:03.905] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: baersadditions
-[06Dec2026 13:43:03.926] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: baersadditions finished after 20 ms
-[06Dec2026 13:43:03.926] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
-[06Dec2026 13:43:04.012] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 84 ms
-[06Dec2026 13:43:04.012] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block Tags
-[06Dec2026 13:43:04.020] [main/INFO] [net.minecraft.data.DataGenerator/]: Block Tags finished after 8 ms
-[06Dec2026 13:43:04.020] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Tags
-[06Dec2026 13:43:04.022] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Tags finished after 1 ms
-[06Dec2026 13:43:04.023] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 310 ms
-[06Dec2026 13:43:04.039] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 86, old count: 0, new count: 87, removed stale: 0, written: 86
+[06Dec2026 17:43:38.286] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatadev' with arguments [--gameDir, ., --assetsDir, C:\Users\krist\.gradle\caches\neoformruntime\assets, --assetIndex, 17, --mod, baersadditions, --all, --output, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\generated\\resources, --existing, C:\\Users\\krist\\IdeaProjects\\forge-1.20.1-baer-s-additions\\src\\main\\resources]
+[06Dec2026 17:43:38.629] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [baersadditions]
+[06Dec2026 17:43:38.638] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[06Dec2026 17:43:43.152] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[06Dec2026 17:43:43.502] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/krist/IdeaProjects/forge-1.20.1-baer-s-additions/build/moddev/artifacts/neoforge-21.1.268.jar%23189!/assets/.mcassetsroot' uses unexpected schema
+[06Dec2026 17:43:43.502] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/krist/IdeaProjects/forge-1.20.1-baer-s-additions/build/moddev/artifacts/neoforge-21.1.268.jar%23189!/data/.mcassetsroot' uses unexpected schema
+[06Dec2026 17:43:43.764] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[06Dec2026 17:43:43.843] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 78 ms
+[06Dec2026 17:43:43.843] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[06Dec2026 17:43:43.876] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 32 ms
+[06Dec2026 17:43:43.876] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: baersadditions
+[06Dec2026 17:43:43.892] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: baersadditions finished after 16 ms
+[06Dec2026 17:43:43.893] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: baersadditions
+[06Dec2026 17:43:43.907] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: baersadditions finished after 14 ms
+[06Dec2026 17:43:43.908] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[06Dec2026 17:43:44.008] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 100 ms
+[06Dec2026 17:43:44.008] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block Tags
+[06Dec2026 17:43:44.015] [main/INFO] [net.minecraft.data.DataGenerator/]: Block Tags finished after 7 ms
+[06Dec2026 17:43:44.016] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Tags
+[06Dec2026 17:43:44.016] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Tags finished after 0 ms
+[06Dec2026 17:43:44.016] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 253 ms
+[06Dec2026 17:43:44.037] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 79, old count: 86, new count: 74, removed stale: 6, written: 6

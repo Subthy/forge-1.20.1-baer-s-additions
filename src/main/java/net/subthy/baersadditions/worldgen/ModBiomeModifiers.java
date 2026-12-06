@@ -15,17 +15,11 @@ import net.subthy.baersadditions.BaersAdditions;
 
 
 public class ModBiomeModifiers {
-    public static final ResourceKey<BiomeModifier> Add_Lavender = registerKey("add_lavender");
     public static final ResourceKey<BiomeModifier> Add_Platinum_ore = registerKey("add_platinum_ore");
 
     public static void bootstrap(BootstrapContext<BiomeModifier> context) {
         var placedFeatures = context.lookup(Registries.PLACED_FEATURE);
         var biomes = context.lookup(Registries.BIOME);
-
-        context.register(Add_Lavender, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(Tags.Biomes.IS_PLAINS),
-                HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.Lavender_Placed_Key)),
-                GenerationStep.Decoration.VEGETAL_DECORATION));
 
         context.register(Add_Platinum_ore, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),

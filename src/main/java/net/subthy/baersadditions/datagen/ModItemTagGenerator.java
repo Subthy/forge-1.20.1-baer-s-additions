@@ -22,8 +22,6 @@ public class ModItemTagGenerator extends ItemTagsProvider {
     protected void addTags(HolderLookup.Provider pProvider) {
         // Add Item tags here
         // (minecraft:music_discs no longer exists in 1.21 - discs are now defined by the jukebox_playable component)
-        this.tag(ItemTags.ARROWS)
-                .add(ModItems.Arrow_Test.get());
     }
 
     @Override

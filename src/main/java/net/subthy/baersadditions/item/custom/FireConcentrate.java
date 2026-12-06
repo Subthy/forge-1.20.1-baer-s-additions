@@ -17,7 +17,7 @@ public class FireConcentrate extends Item {
     @Override
     public void appendHoverText(ItemStack pStack, TooltipContext pContext, List<Component> pTooltipComponents, TooltipFlag pIsAdvanced) {
 
-        pTooltipComponents.add(Component.translatable("tooltip.baersadditions.fire_bottle.tooltip"));
+        pTooltipComponents.add(Component.translatable("tooltip.baercraft.fire_bottle.tooltip"));
         super.appendHoverText(pStack, pContext, pTooltipComponents, pIsAdvanced);
     }
 }

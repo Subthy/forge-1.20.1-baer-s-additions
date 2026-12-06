@@ -21,17 +21,14 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.Platinum_Ore);
         blockWithItem(ModBlocks.Deepslate_Platinum_Ore);
         blockWithItem(ModBlocks.Raw_Platinum_Block);
-        // Flower
-        simpleBlock(ModBlocks.Lavender.get(),
-                models().cross(blockTexture(ModBlocks.Lavender.get()).getPath(), blockTexture(ModBlocks.Lavender.get())).renderType("cutout"));
     }
 
     private void blockItem(DeferredBlock<Block> deferredBlock, String appendix) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("baersadditions:block/" + deferredBlock.getId().getPath() + appendix));
+        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("baercraft:block/" + deferredBlock.getId().getPath() + appendix));
     }
 
     private void blockItem(DeferredBlock<Block> deferredBlock) {
-        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("baersadditions:block/" + deferredBlock.getId().getPath()));
+        simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("baercraft:block/" + deferredBlock.getId().getPath()));
     }
 
     private void blockWithItem(DeferredBlock<Block> deferredBlock) {

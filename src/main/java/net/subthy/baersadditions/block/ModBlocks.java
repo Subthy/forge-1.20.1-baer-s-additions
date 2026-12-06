@@ -33,10 +33,6 @@ public class ModBlocks {
             () -> new DropExperienceBlock(UniformInt.of(2, 5), BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE)
                     .requiresCorrectToolForDrops()));
 
-    public static final DeferredBlock<Block> Lavender = registerBlock("lavender",
-            () -> new FlowerBlock(MobEffects.REGENERATION, 6, BlockBehaviour.Properties.ofFullCopy(Blocks.ALLIUM)));
-    public static final DeferredBlock<Block> Potted_Lavender = BLOCKS.register("potted_lavender",
-            () -> new FlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT, Lavender, BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_ALLIUM)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

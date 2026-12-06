@@ -1,0 +1,18 @@
+{
+  "rainbow_road": {
+    "sounds": [
+      {
+        "name": "baercraft:rainbow_road",
+        "stream": true
+      }
+    ]
+  },
+  "plushie_sound": {
+    "sounds": [
+      {
+        "name": "baercraft:plushie_sound",
+        "stream": true
+      }
+    ]
+  }
+}

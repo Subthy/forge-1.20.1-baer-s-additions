@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "platinum",
+  "ingredient": {
+    "item": "baercraft:platinum_ore"
+  },
+  "result": {
+    "count": 1,
+    "id": "baercraft:platinum_ingot"
+  }
+}

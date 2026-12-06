@@ -1,0 +1,8 @@
+{
+  "comparator_output": 4,
+  "description": {
+    "translate": "jukebox_song.baercraft.rainbow_road"
+  },
+  "length_in_seconds": 88.0,
+  "sound_event": "baercraft:rainbow_road"
+}

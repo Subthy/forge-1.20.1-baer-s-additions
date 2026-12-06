@@ -1,0 +1,32 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "baercraft:items/gold_coin_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "baercraft:count": 1
+      },
+      "model": "baercraft:item/gold_coin_0"
+    },
+    {
+      "predicate": {
+        "baercraft:count": 16
+      },
+      "model": "baercraft:item/gold_coin_1"
+    },
+    {
+      "predicate": {
+        "baercraft:count": 32
+      },
+      "model": "baercraft:item/gold_coin_2"
+    },
+    {
+      "predicate": {
+        "baercraft:count": 64
+      },
+      "model": "baercraft:item/gold_coin_3"
+    }
+  ]
+}

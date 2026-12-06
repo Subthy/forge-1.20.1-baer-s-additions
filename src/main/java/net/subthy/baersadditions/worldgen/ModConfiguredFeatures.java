@@ -23,7 +23,6 @@ import net.subthy.baersadditions.block.ModBlocks;
 import java.util.List;
 
 public class ModConfiguredFeatures {
-    public static final ResourceKey<ConfiguredFeature<?, ?>> Lavender_Key = registerKey("lavender");
     public static final ResourceKey<ConfiguredFeature<?, ?>> Overworld_Platinum_Ore_Key = registerKey("platinum_ore");
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
@@ -37,11 +36,6 @@ public class ModConfiguredFeatures {
                 OreConfiguration.target(deepslateReplaceabeles, ModBlocks.Deepslate_Platinum_Ore.get().defaultBlockState()));
 
         register(context, Overworld_Platinum_Ore_Key, Feature.ORE, new OreConfiguration(overworldPlatinumOres, 4));
-
-        //Flowers
-        register(context, Lavender_Key, Feature.FLOWER,
-                new RandomPatchConfiguration(32,6,2, PlacementUtils.onlyWhenEmpty(Feature.SIMPLE_BLOCK,
-                        new SimpleBlockConfiguration(BlockStateProvider.simple(ModBlocks.Lavender.get())))));
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {

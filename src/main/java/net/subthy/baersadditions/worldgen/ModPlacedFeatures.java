@@ -16,14 +16,11 @@ import java.util.List;
 
 public class ModPlacedFeatures {
 
-    public static final ResourceKey<PlacedFeature> Lavender_Placed_Key = registerKey("lavender_placed");
     public static final ResourceKey<PlacedFeature> Platinum_Ore_Placed_Key = registerKey("platinum_placed");
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
         HolderGetter<ConfiguredFeature<?, ?>> configuredFeature = context.lookup(Registries.CONFIGURED_FEATURE);
 
-        register(context, Lavender_Placed_Key, configuredFeature.getOrThrow(ModConfiguredFeatures.Lavender_Key),
-                List.of(RarityFilter.onAverageOnceEvery(16), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP, BiomeFilter.biome()));
         register(context, Platinum_Ore_Placed_Key, configuredFeature.getOrThrow(ModConfiguredFeatures.Overworld_Platinum_Ore_Key),
                 ModOrePlacement.commonOrePlacement(3,
                         HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(0))));

@@ -16,14 +16,12 @@ public class ModCreativeModeTabs {
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> BAERSADDITIONS_TAB = CEATIVE_MOD_TABS.register("baersadditons_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BaerCraft_Tome.get()))
-                    .title(Component.translatable("creativetab.baersadditions_tab"))
+                    .title(Component.translatable("creativetab.baercraft_tab"))
                     .displayItems((pParamiters, pOutput) -> {
                         pOutput.accept(ModItems.Platinum_Ingot.get());
                         pOutput.accept(ModItems.Platinum_Nugget.get());
-                        pOutput.accept(ModItems.Peoples_Republic_Tome.get());
-                        pOutput.accept(ModItems.BaerCraft_Quests.get());
+                        pOutput.accept(ModItems.BaerCraft_Server_Tome.get());
                         pOutput.accept(ModItems.BaerCraft_Tome.get());
-                        pOutput.accept(ModItems.Trash_Panda_Craft_Tome.get());
                         pOutput.accept(ModItems.Blood_Concentrate.get());
                         pOutput.accept(ModItems.Death_Concentrate.get());
                         pOutput.accept(ModItems.Fire_Concentrate.get());
@@ -32,18 +30,18 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.Oxytocin_Concentrate.get());
                         pOutput.accept(ModItems.Vial_Bottle.get());
                         pOutput.accept(ModItems.Experience_Concentrate.get());
+                        pOutput.accept(ModItems.Dragon_Concentrate.get());
                         pOutput.accept(ModItems.Raw_Platinum.get());
                         pOutput.accept(ModItems.Rainbow_Road.get());
-                        pOutput.accept(ModItems.PokeASub_Tome.get());
                         pOutput.accept(ModItems.Copper_Coin.get());
                         pOutput.accept(ModItems.Iron_Coin.get());
                         pOutput.accept(ModItems.Gold_Coin.get());
-                        pOutput.accept(ModItems.Diamond_Coin.get());
                         pOutput.accept(ModItems.Netherite_Coin.get());
+                        pOutput.accept(ModItems.WorldEdit_Wand.get());
+                        ModItems.WorldEdit_Brushes.forEach(brush -> pOutput.accept(brush.get()));
 
                         pOutput.accept(ModBlocks.Platinum_Block.get());
                         pOutput.accept(ModBlocks.Platinum_Ore.get());
-                        pOutput.accept(ModBlocks.Lavender.get());
                         pOutput.accept(ModBlocks.Deepslate_Platinum_Ore.get());
                         pOutput.accept(ModBlocks.Raw_Platinum_Block.get());
 

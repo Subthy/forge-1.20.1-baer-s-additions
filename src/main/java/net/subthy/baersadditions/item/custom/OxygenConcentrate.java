@@ -17,7 +17,7 @@ public class OxygenConcentrate extends Item {
     @Override
     public void appendHoverText(ItemStack pStack, TooltipContext pContext, List<Component> pTooltipComponents, TooltipFlag pIsAdvanced) {
 
-        pTooltipComponents.add(Component.translatable("tooltip.baersadditions.oxygen_bottle.tooltip"));
+        pTooltipComponents.add(Component.translatable("tooltip.baercraft.oxygen_bottle.tooltip"));
         super.appendHoverText(pStack, pContext, pTooltipComponents, pIsAdvanced);
     }
 }

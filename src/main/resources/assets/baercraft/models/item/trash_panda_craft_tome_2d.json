@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "baercraft:item/trash_panda_craft_tome_2d"
+  }
+}

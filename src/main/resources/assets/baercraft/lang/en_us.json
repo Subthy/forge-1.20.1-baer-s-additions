@@ -1,0 +1,54 @@
+{
+  "item.baercraft.platinum_ingot": "Platinum Ingot",
+  "item.baercraft.platinum_nugget": "Platinum Nugget",
+  "item.baercraft.vial_bottle": "Vial Bottle",
+  "item.baercraft.baercraft_quests": "BaerCraft's Quest Book",
+  "item.baercraft.baercraft_tome": "BaerCraft's Tome",
+  "item.baercraft.baercraft_servers_tome": "BaerCraft's Server Tome",
+  "item.baercraft.blood_concentrate": "Blood Concentrate",
+  "item.baercraft.death_concentrate": "Death Concentrate",
+  "item.baercraft.fire_concentrate": "Fire Concentrate",
+  "item.baercraft.overworld_concentrate": "Overworld Concentrate",
+  "item.baercraft.oxygen_concentrate": "Oxygen Concentrate",
+  "item.baercraft.oxytocin_concentrate": "Oxytocin Concentrate",
+  "item.baercraft.experience_concentrate": "Experience Concentrate",
+  "item.baercraft.dragon_concentrate": "Dragon Concentrate",
+  "item.baercraft.raw_platinum": "Raw Platinum",
+
+  "item.baercraft.copper_coin": "Copper Coin",
+  "item.baercraft.iron_coin": "Iron Coin",
+  "item.baercraft.gold_coin": "Gold Coin",
+  "item.baercraft.netherite_coin": "Netherite Coin",
+
+  "item.baercraft.worldedit_wand_item": "The Wand",
+  "item.baercraft.worldedit_brush_0": "WorldEdit Brush 0",
+  "item.baercraft.worldedit_brush_1": "WorldEdit Brush 1",
+  "item.baercraft.worldedit_brush_2": "WorldEdit Brush 2",
+  "item.baercraft.worldedit_brush_3": "WorldEdit Brush 3",
+  "item.baercraft.worldedit_brush_4": "WorldEdit Brush 4",
+  "item.baercraft.worldedit_brush_5": "WorldEdit Brush 5",
+  "item.baercraft.worldedit_brush_6": "WorldEdit Brush 6",
+  "item.baercraft.worldedit_brush_7": "WorldEdit Brush 7",
+  "item.baercraft.worldedit_brush_8": "WorldEdit Brush 8",
+
+  "block.baercraft.platinum_block": "Platinum Block",
+  "block.baercraft.platinum_ore": "Platinum Ore",
+  "block.baercraft.raw_platinum_block": "Raw Platinum Block",
+  "block.baercraft.deepslate_platinum_ore": "Deepslate Platinum Ore",
+
+  "item.baercraft.rainbow_road": "§4A§cn§6t§ei§ab§2a§1n§9g §d- §4R§ca§6i§en§ab§2o§1w §bR§do§5a§4d",
+  "jukebox_song.baercraft.rainbow_road": "§6§lAntibang - Rainbow Road Unmastered",
+
+  "tooltip.baercraft.vial_bottle.tooltip": "§oJust an empty vile",
+  "tooltip.baercraft.experience_bottle.tooltip": "§oExperience concentrate is a concentrated form of experience that cannot be made, but only found. Currently, the only known location are strongholds and plaque asylums.",
+  "tooltip.baercraft.blood_bottle.tooltip": "§4§oNot recommended to ingest.",
+  "tooltip.baercraft.death_bottle.tooltip": "§4§oNot recommended to ingest.",
+  "tooltip.baercraft.fire_bottle.tooltip": "§4§oSpicy.",
+  "tooltip.baercraft.nether_bottle.tooltip": "§oNether concentrate is an extremely potent, deadly concentrate derived from all things Nether. It's so deadly that it is no longer made and has only been rarely spotted in Nether cities. Some say killing the Wither also offers a chance of obtaining it.§4§o Not recommended to ingest. Highly toxic.",
+  "tooltip.baercraft.overworld_bottle.tooltip": "§oOverworld concentrate is the purest concentrate of them all, harvesting all power from the Overworld. While it's currently unknown how to create it, it can be found rarely in the Thornborn Towers.",
+  "tooltip.baercraft.oxygen_bottle.tooltip": "§oOxygen concentrate has only been found in one place. Your best chance of getting this concentrate is by defeating sea serpents.This can be quite difficult to obtain considering sea serpents only appear in deep oceans, including the deep frozen ocean, deep cold ocean, and so on.",
+  "tooltip.baercraft.oxytocin_bottle.tooltip": "§oOxytocin is a hormone that our bodies produce. It's also known as the love hormone. It can help us bond with loved ones. Oxytocin concentrate currently has no recipe, but it can, however, be found in places like Foundries, Nether cities, and more.",
+
+  "creativetab.baercraft_tab": "Baer's Additions"
+
+}
