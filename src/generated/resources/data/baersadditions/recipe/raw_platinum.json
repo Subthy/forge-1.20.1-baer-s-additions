@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "baersadditions:raw_platinum_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "baersadditions:raw_platinum"
+  }
+}

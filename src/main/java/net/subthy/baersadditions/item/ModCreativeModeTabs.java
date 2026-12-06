@@ -4,9 +4,9 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
 import net.subthy.baersadditions.BaersAdditions;
 import net.subthy.baersadditions.block.ModBlocks;
 
@@ -14,7 +14,7 @@ public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CEATIVE_MOD_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, BaersAdditions.MOD_ID);
 
-    public static final RegistryObject<CreativeModeTab> BAERSADDITIONS_TAB = CEATIVE_MOD_TABS.register("baersadditons_tab",
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> BAERSADDITIONS_TAB = CEATIVE_MOD_TABS.register("baersadditons_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BaerCraft_Tome.get()))
                     .title(Component.translatable("creativetab.baersadditions_tab"))
                     .displayItems((pParamiters, pOutput) -> {
@@ -32,7 +32,6 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.Oxytocin_Concentrate.get());
                         pOutput.accept(ModItems.Vial_Bottle.get());
                         pOutput.accept(ModItems.Experience_Concentrate.get());
-                        pOutput.accept(ModItems.Trash_Panda_Craft_Tome.get());
                         pOutput.accept(ModItems.Raw_Platinum.get());
                         pOutput.accept(ModItems.Rainbow_Road.get());
                         pOutput.accept(ModItems.PokeASub_Tome.get());

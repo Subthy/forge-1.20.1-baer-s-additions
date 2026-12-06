@@ -1,7 +1,7 @@
-// 1.20.1	2024-04-27T16:52:57.8334026	Loot Tables
-ce1a4b575a1f1e4bdc3003844c194596ea1a3068 data/baersadditions/loot_tables/blocks/deepslate_platinum_ore.json
-a2c003cf3f9e42171cdf08c2e527a0aca7b7044e data/baersadditions/loot_tables/blocks/lavender.json
-19d45820ea73d55b394bb00a0700af0587f95674 data/baersadditions/loot_tables/blocks/platinum_block.json
-d605b196abd68b49d898fa855c85c2e136c69285 data/baersadditions/loot_tables/blocks/platinum_ore.json
-15271470a065c83b40a9505226f1e0a42307fcd6 data/baersadditions/loot_tables/blocks/potted_lavender.json
-85da77459e448ec231d5f9a036a6130026265186 data/baersadditions/loot_tables/blocks/raw_platinum_block.json
+// 1.21.1	2026-12-06T13:43:04.0286871	Loot Tables
+4a80aa394875af9acb213009116aa3289b3cb4a0 data/baersadditions/loot_table/blocks/deepslate_platinum_ore.json
+a2c003cf3f9e42171cdf08c2e527a0aca7b7044e data/baersadditions/loot_table/blocks/lavender.json
+19d45820ea73d55b394bb00a0700af0587f95674 data/baersadditions/loot_table/blocks/platinum_block.json
+f171d786db0ce19d2c5ce935c24dbb97ceb72d39 data/baersadditions/loot_table/blocks/platinum_ore.json
+c8385d6d7bae1771f2430b931da282d36b42ce9e data/baersadditions/loot_table/blocks/potted_lavender.json
+85da77459e448ec231d5f9a036a6130026265186 data/baersadditions/loot_table/blocks/raw_platinum_block.json

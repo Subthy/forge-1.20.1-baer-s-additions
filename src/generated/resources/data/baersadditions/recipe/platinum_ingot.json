@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "baersadditions:platinum_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "baersadditions:platinum_ingot"
+  }
+}

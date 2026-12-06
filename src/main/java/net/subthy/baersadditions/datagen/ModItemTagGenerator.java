@@ -5,7 +5,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.level.block.Block;
-import net.minecraftforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.subthy.baersadditions.BaersAdditions;
 import net.subthy.baersadditions.item.ModItems;
 import org.jetbrains.annotations.Nullable;
@@ -21,11 +21,9 @@ public class ModItemTagGenerator extends ItemTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider pProvider) {
         // Add Item tags here
-        this.tag(ItemTags.MUSIC_DISCS)
-                .add(ModItems.Rainbow_Road.get());
+        // (minecraft:music_discs no longer exists in 1.21 - discs are now defined by the jukebox_playable component)
         this.tag(ItemTags.ARROWS)
                 .add(ModItems.Arrow_Test.get());
-
     }
 
     @Override
